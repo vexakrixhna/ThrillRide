@@ -1,0 +1,15 @@
+{
+  "name": "thrillride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive 3D roller coaster simulation built with Three.js and WebGL",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/ride.js --bundle --minify --format=iife --outfile=ride.js",
+    "check": "node check-track.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.170.0"
+  }
+}

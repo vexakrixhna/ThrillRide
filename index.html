@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ThrillRide: An Interactive 3D Roller Coaster Simulation</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="3D roller coaster park"></canvas>
+
+    <header>
+      <h1>Thrill<span>Ride</span></h1>
+      <p>An Interactive 3D Roller Coaster Simulation</p>
+    </header>
+
+    <button id="light" class="light" type="button" aria-pressed="false">☀ Day ↔</button>
+
+    <section class="panel" aria-label="Ride controls">
+      <div class="row">
+        <strong id="status" role="status">Ready</strong>
+        <strong><span id="kmh">0</span> km/h</strong>
+      </div>
+      <div class="buttons">
+        <button id="start" class="primary" type="button">▶ Start Ride</button>
+        <button id="pause" type="button">Ⅱ Pause Ride</button>
+        <button id="reset" type="button">↺ Reset Ride</button>
+      </div>
+      <div class="row">
+        <label for="speed">Ride speed</label>
+        <output id="multiplier" for="speed">1.00×</output>
+      </div>
+      <input id="speed" type="range" min="0.25" max="2" step="0.05" value="1" />
+      <div class="buttons" role="group" aria-label="Camera">
+        <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+        <button type="button" data-view="follow" aria-pressed="false">Follow</button>
+        <button type="button" data-view="first" aria-pressed="false">First-person</button>
+      </div>
+      <p class="hint">Drag to orbit &nbsp;•&nbsp; Scroll to zoom</p>
+    </section>
+
+    <script src="ride.js"></script>
+  </body>
+</html>
