@@ -24,6 +24,7 @@ To use a local server instead, run `python -m http.server 8000` in this folder a
 - `src/ride.js`: park, train, cameras and animation
 - `ride.js`: the built bundle that the page loads
 - `check-track.mjs`: checks track length and smoothness
+- `ThrillRide_Report.docx`: project report
 
 ## Change the code
 
